@@ -1,0 +1,45 @@
+<template>
+    <div class="header">
+        <div class="profile-container">
+        <div class="profile-pic-wrapper">
+        <img src={profilePic} class="profile-pic" />
+        </div>
+        </div>
+        <div class="name">{fullName}</div>
+        <div class="designation">{designation} at {companyName}</div>
+        <div class="location">{companyLocation}</div>
+        <div >
+            <template if:true={trailheadUrl}>
+            <a href={trailheadUrl} target="_blank">
+                <img src={trailhead} class="social-icon" />
+            </a>
+            </template>
+            <template if:true={linkedinUrl}>
+            <a href={linkedinUrl} target="_blank">
+                <img src={linkedin} class="social-icon" />
+            </a>
+            </template>
+            <template if:true={githubUrl}>
+            <a href={githubUrl} target="_blank">
+                <img src={github} class="social-icon" />
+            </a>
+            </template>
+            <!-- <a href={youtubeUrl} target="_blank"> 
+            <img src={youtube} class="social-icon" alt="YouTube" />
+        </a>
+        -->
+        </div>
+            <div class="bubbles">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</template>

@@ -1,0 +1,31 @@
+<template>
+    <lightning-record-view-form record-id={recordId} object-api-name={objectApiName} density="comfy">
+        <lightning-layout multiple-rows>
+            <lightning-layout-item size="12" small-device-size="4" medium-device-size="3"> 
+                <div class="icon-field-wrapper">
+                <lightning-icon icon-name="action:new_account" size="small"  class="left-icon"></lightning-icon>   
+                <lightning-output-field field-name="Address__c"></lightning-output-field>
+                </div>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" small-device-size="4" medium-device-size="3"> 
+                <div class="icon-field-wrapper">
+                <lightning-icon icon-name="action:add_contact" size="small"  class="left-icon"></lightning-icon>  
+                <lightning-output-field field-name="Email__c"></lightning-output-field>
+                </div>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" small-device-size="4" medium-device-size="3"> 
+                <div class="icon-field-wrapper">
+                <lightning-icon icon-name="action:dial_in" size="small"  class="left-icon"></lightning-icon>  
+                <lightning-output-field field-name="Mobile_Number__c"></lightning-output-field>
+                </div>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" small-device-size="4" medium-device-size="3"> 
+            <div class="slds-var-m-top_x-small">  
+            <lightning-button  variant="inverse" label="Download Resume"  icon-name="utility:download" onclick={downloadResume} class="  slds-var-m-bottom_medium"></lightning-button>
+            </div>    
+        </lightning-layout-item>
+        </lightning-layout>
+    </lightning-record-view-form>
+</template>  
+<!-- standard:call_coaching -->
+

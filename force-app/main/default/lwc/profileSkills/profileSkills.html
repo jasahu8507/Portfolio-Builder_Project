@@ -1,0 +1,31 @@
+<template>
+    <div class="slds-var-p-around_large card">
+        <template if:true={techskills.length}>
+        <h2 class="slds-var-m-bottom_medium">
+            Technical Skills
+        </h2>
+        <!-- slds-text-heading_medium  Badge: basic -->
+        <template for:each={techskills} for:item="techskill">
+            <lightning-badge key={techskill} label={techskill} class="slds-badge slds-var-m-bottom_medium" style="font-size: 1rem; " ></lightning-badge>
+        </template>
+        </template>
+        <template if:true={softskills.length}>
+        <h2 class="slds-var-m-bottom_medium">
+            Soft Skills
+        </h2>
+        <!-- Badge: basic -->
+        <template for:each={softskills} for:item="softskill">
+            <lightning-badge key={softskill} label={softskill} class="slds-badge slds-var-m-bottom_medium" style="font-size: 1rem; " ></lightning-badge>
+        </template>
+        </template>
+        <template if:true={tools.length}>
+        <h2 class="slds-var-m-bottom_medium">
+            Tools and Softwares
+        </h2>
+        <!-- Badge: basic -->
+        <template for:each={tools} for:item="tool">
+            <lightning-badge key={tool} label={tool} class="slds-badge slds-var-m-bottom_medium" style="font-size: 1rem; " ></lightning-badge>
+        </template>
+        </template>
+    </div>
+</template> 

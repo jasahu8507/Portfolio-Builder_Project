@@ -1,0 +1,96 @@
+<template>
+    <div class="show-tabs-on-desktop-view" >
+        <lightning-tabset variant="scoped">
+            <lightning-tab label="Summary" icon-name="standard:lead_list">
+                <template if:true={recordId}>
+                    <c-profile-summary record-id={recordId} object-api-name={objectApiName}>
+                    </c-profile-summary>
+                </template>
+            </lightning-tab>
+            <lightning-tab label="Work Experience" icon-name="standard:employee_organization">
+                <template if:true={recordId}>
+                    <c-profile-work-experience record-id={recordId}>
+                    </c-profile-work-experience>
+                </template>
+            </lightning-tab>
+            <lightning-tab label="Skills" icon-name="standard:skill">
+                <template if:true={recordId}>
+                    <c-profile-skills record-id={recordId}>
+                    </c-profile-skills>
+                </template>
+            </lightning-tab>
+            <lightning-tab label="Projects" icon-name="standard:scheduling_workspace">
+                <c-profile-projects></c-profile-projects>
+            </lightning-tab>
+            <lightning-tab label="Education" icon-name="standard:education">
+                <template if:true={recordId}>
+                    <c-profile-education record-id={recordId}>
+                    </c-profile-education>
+                </template>
+            </lightning-tab>
+            <lightning-tab label="Certifications" icon-name="standard:article">
+                <template if:true={recordId}>
+                    <c-profile-certifications record-id={recordId}>
+                    </c-profile-certifications>
+                </template>
+            </lightning-tab>
+            <lightning-tab label="Other Information" icon-name="standard:employee_contact">
+                <template if:true={recordId}>
+                    <c-profile-other-details record-id={recordId}>
+                    </c-profile-other-details>
+                </template>
+            </lightning-tab>
+            
+        </lightning-tabset>
+    </div>
+    <div class="accordion-wrapper show-accordion-on-mobile-view ">
+        <lightning-accordion allow-multiple-sections-open >
+            <lightning-accordion-section name="Summary" label="Summary">
+                <template if:true={recordId}>
+                    <c-profile-summary record-id={recordId} object-api-name={objectApiName}>
+                    </c-profile-summary>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Certifications" label="Certifications">
+                <template if:true={recordId}>
+                    <c-profile-certifications record-id={recordId}>
+                    </c-profile-certifications>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Work Experience" label="Work Experience">
+                <template if:true={recordId}>
+                    <c-profile-work-experience record-id={recordId}>
+                    </c-profile-work-experience>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Skills" label="Skills">
+                <template if:true={recordId}>
+                    <c-profile-skills record-id={recordId}>
+                    </c-profile-skills>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Projects" label="Projects">
+                <c-profile-projects></c-profile-projects>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Education" label="Education">
+                <template if:true={recordId}>
+                    <c-profile-education record-id={recordId}>
+                    </c-profile-education>
+                </template>
+            </lightning-accordion-section>
+
+            <lightning-accordion-section name="Other Information" label="Other Information">
+                <template if:true={recordId}>
+                    <c-profile-other-details record-id={recordId}>
+                    </c-profile-other-details>
+                </template>
+            </lightning-accordion-section>
+
+        </lightning-accordion>
+    </div>
+</template>

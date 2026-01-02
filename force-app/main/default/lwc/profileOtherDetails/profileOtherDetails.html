@@ -1,0 +1,33 @@
+<template>
+    <div class=" slds-var-p-around_large box-style">
+        <template if:true={awards.length}>  
+        <h2>Awards</h2>
+        <lightning-layout multiple-rows>
+        <template for:each={awards} for:item="award">
+            <lightning-layout-item key={award} size="12" small-device-size="6" medium-device-size="4" large-device-size="3" padding="around-small">
+                <div class="style-box">
+                    <img src={awardLogo} alt={award}/>
+                    <span>{award}</span> 
+                </div>
+            </lightning-layout-item>
+        </template>
+    </lightning-layout>
+    </template>
+    <template if:true={languages.length}>
+    <h2 >Languages</h2>
+        <lightning-layout multiple-rows>
+        <template for:each={languages} for:item="language">
+            <lightning-layout-item key={language} size="12" small-device-size="6" medium-device-size="4" large-device-size="3" padding="around-small">
+                <div class="style-box">
+                    <a href={linkedinUrl} target="_blank">
+                    <img src={languageLogo} alt={language}/>
+                    <span>{language}</span> 
+                    </a>
+                </div>
+            </lightning-layout-item>
+        </template>
+    </lightning-layout>
+    </template>
+    </div>
+</template>
+<!-- class="slds-var-m-top_medium" -->

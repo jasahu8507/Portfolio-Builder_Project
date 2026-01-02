@@ -1,0 +1,32 @@
+<template>
+    <div class=" slds-var-p-around_large box-style">
+    <template if:true={sfCertList.length}>
+    <h2 >Salesforce Certifications</h2>
+    <lightning-layout multiple-rows>
+        <template for:each={sfCertList} for:item="cert">
+            <lightning-layout-item key={cert} size="12" small-device-size="6" medium-device-size="4" large-device-size="3" padding="around-small">
+                <div class="cert-box">
+                    <img src={salesforceCertLogo} alt={cert}/>
+                    <span>{cert}</span> 
+                </div>
+            </lightning-layout-item>
+        </template>
+    </lightning-layout>
+    </template>
+    <template if:true={otherCertList.length}>
+    <h2 >Other Certifications</h2>
+    <lightning-layout multiple-rows>    
+            <template for:each={otherCertList} for:item="othercert">
+            <lightning-layout-item key={othercert} size="12" small-device-size="6" medium-device-size="4" large-device-size="3" padding="around-small">
+                <div class="cert-box">
+                    <img src={otherCertLogo} alt={othercert}/>
+                    <span class="slds-var-m-left_medium"> {othercert}</span> 
+                </div>
+            </lightning-layout-item>
+        </template>
+    </lightning-layout>
+    </template>
+    </div>
+
+</template>
+<!-- class="slds-var-m-bottom_medium" -->

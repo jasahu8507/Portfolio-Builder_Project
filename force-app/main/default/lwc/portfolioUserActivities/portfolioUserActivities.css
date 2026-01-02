@@ -1,0 +1,73 @@
+h3
+{
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+}
+
+p
+{
+    font-size: 22px;
+    font-weight: 700;
+    color: #9381ff;
+}
+img
+{
+    height: 75px;
+}
+
+.icon-field-wrapper {
+    display: flex;
+   align-items: center; /* vertically center */
+    gap: 0.5rem; /* space between icon and text */
+}
+.RankIcon :hover{
+    transform: translateY(-3px) scale(1.03);
+    filter: drop-shadow(0 0 8px rgba(79, 172, 254, 0.6));
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+@media(max-width:720px) 
+{
+    img
+    {
+        margin-top:16px;
+        margin-right: 43px;
+    }
+}
+
+/* Tablet & smaller screens */
+@media (max-width: 1024px) {
+    .mob-res {
+        text-align: center;  /* center content */
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .mob-res h3 {
+        font-size: 16px; /* smaller heading */
+    }
+
+    .mob-res p {
+        font-size: 18px; /* adjust text size */
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 720px) {
+    .mob-res {
+        text-align: center;   /* keep content centered */
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 10px;      /* add breathing space */
+    }
+
+    .mob-res h3 {
+        font-size: 18px;
+    }
+
+    .mob-res p {
+        font-size: 20px;
+    }
+}

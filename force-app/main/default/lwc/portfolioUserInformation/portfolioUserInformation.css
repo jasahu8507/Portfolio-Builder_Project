@@ -1,0 +1,8 @@
+
+.icon-field-wrapper {
+    display: flex;
+    align-items: center; /* vertically center */
+    gap: 0.5rem; /* space between icon and text */
+}
+
+

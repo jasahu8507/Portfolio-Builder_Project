@@ -1,0 +1,43 @@
+.card
+{
+    border-radius: 10px;
+    border: 2px solid #d3d3d3;   
+}
+
+.logoStyle
+{
+    width: 35px;
+    height: 35px;
+     border-radius: 50%;   /* makes it a circle */
+    object-fit: cover; 
+    border: 2px 
+
+}
+
+
+/* Tablet View (768px and below) */
+@media (max-width: 768px) {
+    .card {
+        max-width: 90%;  /* allow more flexibility */
+        padding: 12px;
+    }
+
+    .logoStyle {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+/* Mobile View (480px and below) */
+@media (max-width: 480px) {
+    .card {
+        max-width: 95%;   /* almost full width */
+        padding: 10px;
+        border-radius: 8px;
+    }
+
+    .logoStyle {
+        width: 28px;
+        height: 28px;
+    }
+}

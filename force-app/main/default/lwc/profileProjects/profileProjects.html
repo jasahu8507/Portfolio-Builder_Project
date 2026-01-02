@@ -1,0 +1,16 @@
+<template>
+     <div class=" slds-var-p-around_large box-style">
+    <lightning-layout multiple-rows>
+        <template for:each={projects} for:item="project" >
+            <lightning-layout-item size="12" medium-device-size="4" small-device-size="6" large-device-size="3" key ={project.name}>
+                <div class="card">
+                    <a href={project.link} target="_blank">
+                        <div class="top">{project.name}</div>
+                        <img src={project.image} alt={project.name} style="width:100%;"/>
+                    </a>
+                </div>
+            </lightning-layout-item>
+        </template>
+    </lightning-layout>
+    </div>
+</template>

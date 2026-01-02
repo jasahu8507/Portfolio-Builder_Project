@@ -1,0 +1,14 @@
+.userInfoAndActivityWrapper
+{
+    background: #3E3A75;
+    padding: 16px 16px 16px 16px;
+}
+
+@media (max-width: 720px)
+{
+    .userInfoAndActivityWrapper
+    {
+        max-width:720px;
+        text-align: center;
+    }
+}

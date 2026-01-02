@@ -1,0 +1,51 @@
+<template>
+    <div class="header">
+        <!-- Text Section -->
+        <div class="text-section">
+            <div class="tag"> ☆  WELCOME TO MY PORTFOLIO  ☆</div>
+            <h1>
+                HELLO AND WELCOME!<br />
+                I AM GLAD YOU ARE HERE<br />              
+                I AM <span class="highlight">{fullName}</span>
+            </h1>
+            <p class="subtitle">
+                {designation} at {companyName} {companyLocation}
+            </p>
+            <div>
+                <template if:true={trailheadUrl}>
+                    <a href={trailheadUrl} target="_blank">
+                        <img src={trailhead} class="social-icon" />
+                    </a>
+                </template>
+                <template if:true={linkedinUrl}>
+                    <a href={linkedinUrl} target="_blank">
+                        <img src={linkedin} class="social-icon" />
+                    </a>
+                </template>
+                <template if:true={githubUrl}>
+                    <a href={githubUrl} target="_blank">
+                        <img src={github} class="social-icon" />
+                    </a>
+                </template>
+                <!-- <a href={youtubeUrl} target="_blank"> 
+            <img src={youtube} class="social-icon" alt="YouTube" />
+        </a>
+        --><br/>
+        <lightning-button 
+                variant="inverse" 
+                label="Let's Talk" 
+                onclick={openWhatsApp}
+                style="margin-top:20px;">
+            </lightning-button>
+            </div>
+        </div>
+
+        <!-- Image Section -->
+        <div class="image-section">
+            <!-- <div class="yellow-bg"></div> -->
+            <!-- <div class="profile-pic-wrapper"> -->
+            <img src={profilePic} class="profile-pic" />
+            </div>
+            <!-- show explore tab -->
+    </div>
+</template>

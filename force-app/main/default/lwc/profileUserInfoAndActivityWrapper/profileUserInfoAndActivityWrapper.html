@@ -1,0 +1,26 @@
+<template>
+    <div class="userInfoAndActivityWrapper">
+        <lightning-layout multiple-rows>
+            <lightning-layout-item size="12" >
+                <template if:true={recordId}>
+                    <c-portfolio-user-information
+                        record-id={recordId}
+                        object-api-name={objectApiName}
+                        resumeurl={resumeurl}>
+                    </c-portfolio-user-information>
+                </template>
+            </lightning-layout-item>
+            <lightning-layout-item size="12"  class=" slds-m-top_small ">
+                <template if:true={rank}>
+                    <c-portfolio-user-activities
+                        rank={rank}
+                        badges={badges}
+                        points={points}
+                        trails={trails}>
+                    </c-portfolio-user-activities>
+                </template>
+            </lightning-layout-item>
+        </lightning-layout>
+    </div>
+</template>
+<!-- slds-m-left_xx-small -->

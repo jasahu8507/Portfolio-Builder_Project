@@ -1,0 +1,21 @@
+h2
+{
+    background: linear-gradient(-45deg, #6e54ff, #796aff, #8e54e9, #6447e6); ;
+    color:white;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+.card
+{
+    border-radius: 10px;
+    border: 2px solid #d3d3d3;   
+}
+
+.slds-badge
+{
+    --slds-c-badge-font-size:1rem;
+    --slds-c-badge-text-color: black;
+    --slds-c-badge-color-background: #CBD2DC;
+
+}

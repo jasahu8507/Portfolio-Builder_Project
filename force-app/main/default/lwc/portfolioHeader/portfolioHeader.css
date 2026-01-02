@@ -1,0 +1,165 @@
+.header
+{
+    /* background: #9381ff; 
+    min-height: 300px;
+    text-align: center ;
+    padding: 30px 16px;*/
+    position: relative;
+    /* background:  linear-gradient(-45deg, #6e54ff, #796aff, #8e54e9, #6447e6); */
+     background: linear-gradient(
+        83.2deg,
+        rgba(150,93,233,1) 10.8%,
+        rgba(99,88,238,1) 94.3%);
+    background-size: 400% 400%;
+    /* animation: gradientBG 12s ease-in-out infinite; */
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    overflow: hidden;
+    background-size: cover;
+} 
+
+/*
+.profile-pic
+{
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    border: 4px solid white;
+
+}*/
+.profile-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+.profile-pic-wrapper {
+    position: relative;
+    border-radius: 50%;
+    padding: 5px; /* space for border */
+    background: linear-gradient(135deg, #12a4b2, #b6e2f9, #eddda3, #ff9966); /* gradient border */
+    display: inline-block;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.profile-pic {
+    border-radius: 50%;
+    display: block;
+    width: 160px;
+    height: 160px;
+    border: 4px solid white; /* inner white border */
+    transition: transform 0.3s ease;
+}
+
+/* Hover Effects */
+.profile-pic-wrapper:hover {
+    transform: scale(1.05) rotate(3deg);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.3), 0 0 20px rgba(255,255,255,0.6);
+}
+
+.profile-pic-wrapper:hover .profile-pic {
+    transform: scale(1.03);
+}
+.name
+{
+    /*color: aliceblue;
+    font-size: 32px;
+    font-weight: 700; */
+    font-size: 2.2rem; /* Bigger name */
+    font-weight: 700;  /* Bold for prominence */
+    letter-spacing: 2px; /* Premium spacing */
+    margin: 0;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.4); /* Subtle glow */
+}
+.designation
+{
+    /*font-weight: 600; 
+    font-size: 24px;
+    color:white;
+    */
+    font-size: 24px;
+    font-weight: 500; /* Medium weight */
+    margin: 0.3rem 0;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+.location
+{
+    /*font-size: 24px;
+    color: white;
+    font-weight: 600;
+    */
+    font-size: 21px;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 0rem;
+}
+.social-icon
+{
+    width: 45px;
+    height: 45px;
+    margin: 16px 16px 0px 0px;
+    cursor: pointer;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 8px rgba(255,255,255,0.7));
+}
+
+/* Bubble container */
+.bubbles {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Individual bubbles */
+.bubbles span {
+    position: absolute;
+    bottom: -20px;
+    background: rgba(255, 255, 255, 0.15); /* light bubbles matching bg */
+    border-radius: 50%;
+    animation: bubbleUp 10s infinite ease-in;
+}
+
+/* Random sizes and positions */
+.bubbles span:nth-child(1) { width: 40px; height: 40px; left: 10%; animation-delay: 6s; }
+.bubbles span:nth-child(2) { width: 20px; height: 20px; left: 20%; animation-delay: 3s; }
+.bubbles span:nth-child(3) { width: 30px; height: 30px; left: 30%; animation-delay: 4s; }
+.bubbles span:nth-child(4) { width: 25px; height: 25px; left: 40%; animation-delay: 5s; }
+.bubbles span:nth-child(5) { width: 15px; height: 15px; left: 50%; animation-delay: 3s; }
+.bubbles span:nth-child(6) { width: 40px; height: 40px; left: 60%; animation-delay: 5s; }
+.bubbles span:nth-child(7) { width: 15px; height: 15px; left: 70%; animation-delay: 7s; }
+.bubbles span:nth-child(8) { width: 20px; height: 20px; left: 80%; animation-delay: 4s; }
+.bubbles span:nth-child(9) { width: 15px; height: 15px; left: 90%; animation-delay: 4s; }
+.bubbles span:nth-child(10) { width: 30px; height: 30px; left: 95%; animation-delay: 6s; }
+
+/* Bubble animation */
+@keyframes bubbleUp {
+    0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.4;
+    }
+    50% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-120vh) scale(0.6);
+        opacity: 0;
+    }
+}
+
+/*  
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+*/

@@ -1,0 +1,49 @@
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* subtle shadow */
+    max-width: 800px;
+    margin: 8px 16px;  /*top-bottom: 8px, center horizontally */
+    text-align: center;
+    font-family: Arial, sans-serif;
+    object-fit: cover;  
+    display: block;
+    border: 2px solid #d3d3d3;      /* Light gray solid border */
+    border-radius: 8px;             /* Rounded corners */
+    padding: 12px;                  /* Inner spacing */               
+    background-color: #f9f9f9;  ;
+}
+.card:hover
+{
+    transform: translateY(-3px) scale(1.03);
+    filter: drop-shadow(0 0 8px rgb(223, 216, 216));
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+/* Consistent image height */
+img {
+    height: 350px;
+    border-radius: 6px;  
+    
+}
+
+/* Hover effect for bottom section */
+.card .bottom:hover {
+    opacity: 0.7;
+}
+
+.card .top
+{
+    border: none;
+    outline: none;
+    padding: 8px;
+    color: white;
+    background-color: #9381ff;
+    text-align: center;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 6px;     
+}
+.box-style
+{
+    border-radius: 10px;
+    border: 2px solid #d3d3d3;   
+}

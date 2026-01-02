@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <isExposed>false</isExposed>
+    <targetConfigs>
+        <targetConfig targets="lightningCommunity__Default">
+            <property name="On_the_Spot_Award" label="On the Spot Award" type="String"></property>
+            <property name="Feedback_Enabler_Award" label="Feedback Enabler Award" type="String"></property>
+            <property name="Appreciation_Certificate" label="Service and Commitment Award" type="String"></property>
+            <property name="Service_and_Commitment_Award" label="Appreciation Certificate" type="String"></property>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>
